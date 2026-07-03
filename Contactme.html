@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Ayaan Saiyed Portfolio</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+            background-color: black;
+            color: white;
+        }
+
+        nav {
+            background: rgb(253, 248, 248);
+            display: flex;
+            justify-content: center;
+            gap: 80px;
+            padding: 15px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: black;
+            font-weight: bold;
+        }
+
+        .main {
+            display: flex;
+            justify-content: space-between;
+            padding: 50px;
+        }
+
+        .highlight {
+            color: goldenrod;
+        }
+
+        .btn {
+            background: goldenrod;
+            border: none;
+            padding: 10px 20px;
+            cursor: pointer;
+        }
+
+        .profile {
+            border: 2px solid orange;
+            padding: 20px;
+        }
+
+        .profile img {
+            width: 150px;
+            opacity: 0.6;
+        }
+
+        .form {
+            padding: 50px;
+        }
+
+        .row {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 20px;
+        }
+
+        input, textarea {
+            background: goldenrod;
+            border: none;
+            padding: 10px;
+        }
+
+        input {
+            width: 45%;
+        }
+
+        textarea {
+            width: 100%;
+            height: 120px;
+        }
+
+        .submit {
+            display: block;
+            margin: 20px auto;
+            padding: 10px 40px;
+            background: lightgrey;
+            border: none;
+            cursor: pointer;
+        }
+
+        footer {
+            background: orange;
+            display: flex;
+            justify-content: space-around;
+            padding: 20px;
+            color: black;
+        }
+    </style>
+</head>
+
+<body>
+
+<nav>
+    <a href="web_design.html">Home</a>
+    <a href="Untitled-2.html">About</a>
+    <a href="Contactme.html">Contact</a>
+</nav>
+
+<div class="main">
+    <div>
+        <p>Hello I'm</p>
+        <h1>Ayaan <span class="highlight">Saiyed</span></h1>
+        <p>A software development student</p>
+        <button class="btn">Hire me</button>
+    </div>
+
+    <div class="profile">
+        <img src="https://cdn-icons-png.flaticon.com/512/847/847969.png">
+    </div>
+</div>
+
+<div class="form">
+
+    <div class="row">
+        <input type="text" placeholder="Name">
+        <input type="email" placeholder="Email">
+    </div>
+
+    <textarea placeholder="Inquiry"></textarea>
+
+    <button class="submit">Submit</button>
+
+</div>
+
+<footer>
+    <p>Instagram</p>
+    <p>Email</p>
+    <p>Facebook</p>
+</footer>
+
+</body>
+</html>

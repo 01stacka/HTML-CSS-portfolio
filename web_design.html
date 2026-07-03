@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: black;
+    color: rgb(255, 254, 254);
+}
+
+/* NAVBAR */
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+    background-color: #ffffff;
+    padding: 15px;
+}
+
+nav a {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+
+/* MAIN */
+.container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 60px;
+}
+
+.left h1 {
+    font-size: 55px;
+}
+
+.left span {
+    color: goldenrod;
+}
+
+/* BUTTON */
+.btn {
+    background-color: goldenrod;
+    color: black;
+    padding: 10px 25px;
+    border: none;
+    cursor: pointer;
+}
+
+/* PROFILE */
+.profile {
+    width: 220px;
+    height: 220px;
+    border: 2px solid orange;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #001f2f;
+}
+
+.profile img {
+    width: 120px;
+    opacity: 0.7;
+}
+
+/* INTRO */
+.intro {
+    background-color: #b8860b;
+    width: 60%;
+    margin: 40px auto;
+    padding: 30px;
+    text-align: center;
+}
+
+/* FOOTER */
+footer {
+    display: flex;
+    justify-content: space-around;
+    background-color: orange;
+    padding: 20px;
+    color: black;
+}
+</style>
+
+</head>
+
+<body>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">About</a>
+    <a href="#">Contact</a>
+</nav>
+
+<div class="container">
+    
+    <div class="left">
+        <p>Hello I'm</p>
+        <h1>Ayaan <span>Saiyed</span></h1>
+        <p>A software development student</p>
+        <button class="btn">Hire me</button>
+    </div>
+
+    <div class="profile">
+        <img src="https://cdn-icons-png.flaticon.com/512/149/149071.png" alt="profile">
+    </div>
+
+</div>
+
+<div class="intro">
+    <h3>Brief introduction</h3>
+    <p>
+        I'm a Year 12 student studying T Level Digital Software Development,
+        building skills in programming and software design.
+    </p>
+</div>
+
+<footer>
+    <div>Instagram</div>
+    <div>Email</div>
+    <div>Facebook</div>
+</footer>
+
+</body>
+</html>
